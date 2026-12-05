@@ -1,3 +1,10 @@
+## Overview (English)
+**Monthly Report Assistant (`Auto_Creation_Report`)** is a full-stack web application built to help community members write and review monthly reports.
+
+- **Key Features**: Guided report entry, previous-month reference, revenue/work-hour charts, Notion-ready output, PDF export, and AI-assisted reflection/goal suggestions (via OpenAI API).
+- **Tech Stack**: React 18, TypeScript, Tailwind CSS, Recharts, jsPDF (Frontend) / Python, FastAPI, SQLAlchemy, SQLite, JWT auth, OpenAI SDK (Backend) / Docker & Docker Compose.
+- **Distribution**: Packaged with Docker and one-click startup scripts for macOS/Windows users (9 versions released on GitHub Releases: `v1.0.0`–`v1.0.8`).
+
 # 📊 月報作成支援ツール (Monthly Report Assistant) v1.0.8
 
 コミュニティメンバーの月報作成時間を大幅に短縮し、より見やすく伝わりやすい月報を簡単に作成できるWebアプリケーションです。
